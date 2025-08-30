@@ -3,8 +3,8 @@ import axios from 'axios';
 import './App.css';
 
 // La URL del backend.
-// const API_URL = '';
- 
+const API_URL = '/api/todos';
+
 function App() {
   const [todos, setTodos] = useState([]);
   const [newTodo, setNewTodo] = useState('');
